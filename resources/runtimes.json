@@ -1,0 +1,32 @@
+{
+  "whisper": {
+    "tag": "b5907",
+    "commit": "5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec",
+    "source": {
+      "url": "https://codeload.github.com/ggml-org/whisper.cpp/zip/5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec",
+      "sha256": "57b04e08778680fc59979126ec9159d90e6771f918296a7dd6019f7156463529"
+    }
+  },
+  "llama": {
+    "tag": "b13517",
+    "license": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b13517/LICENSE",
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+    },
+    "cpu": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13517/llama-b13517-bin-win-cpu-x64.zip",
+      "sha256": "d8922051ffc4eff0dd0cb9a23d2fb511849cc980c830030008da40e889ddeee3"
+    },
+    "vulkan": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13517/llama-b13517-bin-win-vulkan-x64.zip",
+      "sha256": "2a1700320046a45e821c579513b0c9592fc6e18e6cbd1827b8b3ab9188525c59"
+    }
+  },
+  "vulkan_sdk": {
+    "version": "1.4.370.0",
+    "installer": {
+      "url": "https://vulkan.lunarg.com/sdk/download/1.4.370.0/windows/vulkansdk-windows-X64-1.4.370.0.exe",
+      "sha256": "05b984f7279c82b5e4cee9db326ade1f759230fa07a37f5f1f486f158f3a4102"
+    }
+  }
+}

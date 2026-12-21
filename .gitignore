@@ -1,0 +1,9 @@
+.venv/
+.build/
+build/
+dist/
+runtime/
+stt-model/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

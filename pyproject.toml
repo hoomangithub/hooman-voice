@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hooman-voice"
+version = "0.1.0"
+description = "Lokales deutsches Diktat für Windows"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pyside6-essentials>=6.8,<7",
+    "sounddevice>=0.5,<1",
+    "numpy>=2,<3",
+    "scipy>=1.15,<2",
+    "webrtcvad-wheels>=2.0.14,<3",
+    "httpx>=0.28,<1",
+    "psutil>=7,<8",
+    "pywin32>=310; sys_platform == 'win32'",
+    "comtypes>=1.4; sys_platform == 'win32'",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hooman_voice"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "pytest-qt>=4.4,<5",
+    "pywinauto>=0.6.9; sys_platform == 'win32'",
+    "pyinstaller>=6.12,<7",
+    "cmake>=3.24,<5",
+    "pyright>=1.1.400,<2",
+    "ruff>=0.11,<1",
+]
+
+[tool.pytest.ini_options]
+qt_api = "pyside6"
+testpaths = ["tests"]
+addopts = "--strict-markers"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = [".build", "build", "dist", "runtime", "stt-model"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pyright]
+include = ["src", "tests", "scripts"]
+pythonVersion = "3.12"
+pythonPlatform = "Windows"
+typeCheckingMode = "basic"
+venvPath = "."
+venv = ".venv"

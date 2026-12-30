@@ -1,6 +1,6 @@
 # Hooman Voice
 
-Lokales deutsches Diktat für Windows 10/11 x64. **Strg+Leertaste** startet und stoppt die Aufnahme. Hooman Voice erkennt Sprache, überarbeitet den Text und kopiert ihn als Unicode in die Zwischenablage. Wenn dasselbe sichere Eingabeziel noch aktiv ist, sendet die App zusätzlich Strg+V. Nach einem Zielwechsel bleibt der Text nur in der Zwischenablage. Bei einem Fehler in der Überarbeitung lässt sich das Original manuell kopieren.
+Lokales deutsches Diktat für Windows 10/11 x64. **Strg+Leertaste** startet und stoppt die Aufnahme. Hooman Voice erkennt Sprache, überarbeitet den Text und kopiert ihn als Unicode in die Zwischenablage. Wenn dasselbe sichere Eingabeziel noch aktiv ist, sendet die App zusätzlich Strg+V. Nach einem Zielwechsel bleibt der Text nur in der Zwischenablage. Scheitert die Überarbeitung oder erscheint sie unplausibel, wird nichts automatisch eingefügt. Das Original lässt sich manuell kopieren.
 
 ## Ersteinrichtung unter Windows 10/11 (x64)
 

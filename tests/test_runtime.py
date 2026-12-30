@@ -114,7 +114,8 @@ class _Harness:
             if endpoint == "v1/chat/completions/input_tokens":
                 return httpx.Response(200, json={"input_tokens": 134})
             if endpoint == "v1/chat/completions":
-                text = json.loads(request.content)["messages"][-1]["content"]
+                message = json.loads(request.content)["messages"][-1]["content"]
+                text = "\n".join(message.split("\n> ")[1:])
                 if text != "Guten Tag.":
                     self.revisions.append((child, text))
                     if child.target == "vulkan" and self.lose_llama and text.startswith("Zweitens"):
